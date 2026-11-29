@@ -3,10 +3,10 @@
 .DESCRIPTION
   Canonical version = CMake `project(HCSInfer VERSION x.y.z)` + `set(HCS_VERSION_SUFFIX "-rc.N")`.
   Spellings that must match (AGENTS.md 22, release.yml):
-    tag            v1.1.0-rc.1   (or v1.1.0 for stable)
-    CMake          1.1.0 + "-rc.1"
-    web/package    1.1.0-rc.1
-    pyproject      1.1.0rc1      (PEP 440: -rc.N -> rcN, -beta.N -> bN, -alpha.N -> aN)
+    tag            v1.1.0-rc.2   (or v1.1.0 for stable)
+    CMake          1.1.0 + "-rc.2"
+    web/package    1.1.0-rc.2
+    pyproject      1.1.0rc2      (PEP 440: -rc.N -> rcN, -beta.N -> bN, -alpha.N -> aN)
   Writes `prerelease=true|false` and `version=<semver>` to $GITHUB_OUTPUT when that variable is set.
   Read-only: never modifies any file.
 .EXAMPLE   .\scripts\check-version.ps1 -Tag v1.1.0-rc.1

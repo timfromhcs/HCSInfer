@@ -1,0 +1,44 @@
+# Commands executed in the S6 integration workspace (2026-11-29)
+# Working directory: /workspace/app (Linux cloud container). No secrets, no push, no tag, no release mutation.
+
+git status --short --branch
+git branch -avv
+git log -15 --oneline --decorate --graph --all
+
+# Branch topology / integration decision
+git merge-base main origin/release/v1.1-stable            # 0d25e505... (main 7 ahead, 0 behind)
+git rev-list --left-right --count main...origin/release/v1.1-stable   # 7 0
+git rev-list --left-right --count main...origin/ci/linux-bringup      # 0 11
+git rev-list --left-right --count main...origin/ci/release-dryrun     # 0 33
+git merge-base --is-ancestor origin/ci/linux-bringup origin/ci/release-dryrun && echo YES
+git diff --stat main..origin/ci/release-dryrun | tail -1  # 194 files, 39130 insertions(+), 441 deletions(-)
+git diff --diff-filter=A --numstat main..origin/ci/release-dryrun | sort -rn -k1 | head -25
+git diff main..origin/ci/release-dryrun | grep -E '^\+' | grep -Ei '(hf_token|api[_-]?key|secret[_-]?key|password\s*=|ghp_[A-Za-z0-9]{20})' | head -20
+git merge --ff-only origin/ci/release-dryrun              # Updating 6fed9ec..344123c, no conflicts
+
+# Tool availability (why local CTest is NOT RUN here)
+cmake --version            # command not found
+python3 --version          # command not found
+gcc --version              # command not found
+clang --version            # command not found
+node --version             # v24.22.1
+npm --version              # 11.19.1
+git --version              # 2.47.3
+
+# Web tests (PASS)
+cd web && npm test         # tests 46, pass 46, fail 0, duration_ms 469.303035
+
+# Public, read-only GitHub API checks (GH_TOKEN invalid; no mutation performed)
+curl -sS https://api.github.com/repos/timfromhcs/HCSInfer/commits/344123c/status | head -c 900
+curl -sS 'https://api.github.com/repos/timfromhcs/HCSInfer/actions/runs?per_page=8' | node -e '...'
+# 46060955656 pr-quick-gate completed/success 344123c 2026-11-27T20:03:21Z
+# 46060955267 release        completed/success 344123c 2026-11-27T20:03:20Z
+# 46253725824 hardware-nightly-release queued  6fed9ec 2026-11-29T10:43:38Z
+# 46136285889 hardware-nightly-release cancelled 6fed9ec 2026-11-28T10:40:32Z
+curl -sS 'https://api.github.com/advisories?cve_id=CVE-2026-133710'
+# cve_id CVE-2026-133710, severity high, published 2026-11-20T15:31:36Z
+# html_url https://github.com/advisories/GHSA-92hv-w2fh-9w89
+
+# Official MCP transport specification (webfetch, 2026-07-28 revision)
+# Confirms: POST-only endpoint, MCP-Protocol-Version/Mcp-Method/Mcp-Name headers,
+# 403 on invalid Origin, no GET stream, no protocol-level sessions, SSE stream = request-scoped.

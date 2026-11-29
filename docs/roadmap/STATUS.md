@@ -1,7 +1,53 @@
 # HCSInfer status
 
-Last updated: 2026-11-27 (S0 in progress, release/v1.1-stable; earlier: 2026-11-26 wave A a4 baseline). Statuses: PASS / FAIL / BLOCKED / NOT RUN. Nothing below is claimed without an evidence file or an
+Last updated: 2026-11-29 (integration of the verified CI/platform line, rc.2 source bump). Statuses: PASS / FAIL / BLOCKED / NOT RUN. Nothing below is claimed without an evidence file or an
 inspected source file; items with no evidence are NOT RUN or BLOCKED.
+
+## S6 (2026-11-29): integrate all branch work, honest release state, handoff
+
+Session branch `kilo/soft-axiom-kty` started at `6fed9ec` (= `main`). Branch inventory: `release/v1.1-stable` `0d25e50`
+is an ancestor of `main` (7 behind, 0 ahead — nothing to merge); `ci/linux-bringup` `6bff8df` is an ancestor of
+`ci/release-dryrun` `344123c`; `main` is a direct ancestor of `344123c` (0 ahead / 33 behind). The integration was a
+clean `git merge --ff-only origin/ci/release-dryrun`: **194 files, +39,130 / −441**, no conflicts, no binary or model
+assets added, no secrets in added lines (audit: `git diff --diff-filter=A --numstat` and a grep for token patterns).
+The evidence and commands are in `docs/test-evidence/final-s6/`.
+
+| Gate | Status | Evidence / reason |
+|---|---|---|
+| Branch inventory and clean integration | **PASS** | merge-base `6fed9ec`; `git rev-list --left-right --count main...origin/ci/release-dryrun` = `0 33`; fast-forward to `344123c`, tree clean after merge |
+| Hosted `pr-quick-gate` on integrated head | **PASS** | public GitHub API run `46060955656`, `completed/success` on `344123c` (queried 2026-11-29; GH_TOKEN is invalid, so this is a read-only public query) |
+| Hosted `release` on integrated head | **PASS** | public GitHub API run `46060955267`, `completed/success` on `344123c` |
+| Windows CPU CTest on the wave-2 line (real models) | **PASS (earlier commit, not re-run here)** | `docs/test-evidence/final-v110/w2-salvage/ctest-cpu-final.txt`: 1093/1093, 1406.6 s |
+| Windows Vulkan CTest on Radeon 680M (real models) | **PASS (earlier commit, not re-run here)** | `docs/test-evidence/final-v110/w2-salvage/ctest-vulkan.txt`: 1135/1135, 1456.2 s |
+| Web demo `npm test` re-run in this workspace | **PASS** | Node `v24.22.1`, npm `11.19.1`: 46 tests, 46 pass, 0 fail, 469 ms |
+| Stable `v1.1.0` security gate | **BLOCKED** | CVE-2026-133710 / GHSA-92hv-w2fh-9w89 (high): llama.cpp `hrm_text` loader integer overflow; confirmed via GitHub advisory API; unresolved in `docs/test-evidence/final-v110/w2-release/osv-gate.json` |
+| Self-hosted hardware gate | **NOT RUN** | public GitHub API: `hardware-nightly-release` run `46253725824` queued, `46136285889` cancelled; never completed |
+| rc.2 build, full CTest, package, checksums | **NOT RUN** | this container has no MSVC/CMake/Python and no model files; version bump is source-only. The rc.1 draft release has 8 verified assets |
+| Publishing / signing / PyPI / Vercel | **BLOCKED** | owner-gated; GH_TOKEN invalid in this environment (no push or release mutation attempted) |
+
+Documentation delivered in the same change: rewritten honest [`README.md`](../../README.md), rc.2 release notes
+(`docs/release-notes-1.1.0-rc.2.md`), corrected `CHANGELOG.md`, `SECURITY.md`, `docs/install.md`,
+`docs/support-matrix.md`, version consistency across CMake/pyproject/web package, and the next-agent handoff
+(`docs/roadmap/HANDOFF_NEXT_AGENT.md`).
+
+### Engineering report (S6)
+
+```text
+HCSInfer engineering report
+- Current phase: S6 integration / 1.1.0-rc.2 source (no rc.2 binaries built)
+- Commit: integrated head 344123c; session commits on kilo/soft-axiom-kty follow it
+- Build status: PASS on hosted CI for 344123c; NOT RUN for rc.2 source in this container (no toolchain)
+- Tests: PASS (hosted gates + re-run web 46/46); Windows CTest evidence from earlier real-model runs on the same line
+- Real Radeon 680M test: PASS on the earlier wave-2/salvage commit, NOT RUN for rc.2 source here
+- Real text / VLM / diffusion model: PASS on earlier commits with HCS_TEST_*; NOT RUN for rc.2 source here
+- API/MCP: PASS (experimental, scripted stdio client); Streamable HTTP intentionally out of scope
+- Storage/HDD: PARTIAL (vault prefetch measured; Stage B BLOCKED; physical unplug NOT RUN)
+- Security/licence: PARTIAL; stable tag BLOCKED by CVE-2026-133710; signing/clean VM NOT RUN
+- Performance evidence: docs/test-evidence/final-s2 (B0/B1 controlled, 1.90x decode / 8.27x TTFT)
+- Known limitations: docs/release-notes-1.1.0-rc.2.md
+- Remaining blockers: CVE pin bump, owner publish/sign/clean-machine/Vercel, clean 3x tune, hardware runner
+- Exact next action: bump the pinned llama.cpp past b12556 on a separate compatibility branch with full verification
+```
 
 ## S0 (2026-11-27, in progress): verify the 41 unpushed commits before merging anything
 

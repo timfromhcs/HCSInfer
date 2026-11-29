@@ -1,6 +1,6 @@
 # Support matrix (tested hardware, OS and models)
 
-Version 1.1.0 line (1.1.0-rc.1 verified on the machine below; see the platform table for the other OSes). Status: **one machine, one OS verified end to end** — exactly what the evidence files show. This is not a compatibility guarantee; it is
+Version 1.1.0 line. The source tree is now **1.1.0-rc.2**; the verification below was performed with **1.1.0-rc.1** binaries (rc.2 binaries have not been built yet). Status: **one machine, one OS verified end to end** — exactly what the evidence files show. This is not a compatibility guarantee; it is
 the list of configurations HCSInfer has actually been built and run on, with the status of each. AGENTS.md 20:
 general RDNA/Radeon or Windows claims are **not** made from one device.
 

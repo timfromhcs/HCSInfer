@@ -1,10 +1,24 @@
 # Changelog
 
-Derived from `git log`. The current in-tree version is `1.1.0-rc.1` (CMake `project(VERSION 1.1.0)` plus
-`HCS_VERSION_SUFFIX "-rc.1"`; the wheel spells it `1.1.0rc1`, npm `1.1.0-rc.1`); it is not tagged or published yet.
-Entries describe what the commits changed; PASS/NOT RUN state of each feature is in `docs/roadmap/STATUS.md`.
+Derived from `git log`. The current in-tree version is `1.1.0-rc.2` (CMake `project(VERSION 1.1.0)` plus
+`HCS_VERSION_SUFFIX "-rc.2"`; the wheel spells it `1.1.0rc2`, npm `1.1.0-rc.2`). The rc.2 source has **not** been built
+into binaries; the pushed tag and GitHub draft release are `1.1.0-rc.1`. Entries describe what the commits changed;
+PASS/NOT RUN state of each feature is in `docs/roadmap/STATUS.md`.
 
-## 1.1.0-rc.1 (release candidate, 2026-11-27; not tagged)
+## 1.1.0-rc.2 (source version, 2026-11-29; no binaries built)
+
+- Integrated the verified `ci/release-dryrun` line into the main line by fast-forward: 33 commits, 194 files, including
+  the POSIX/CPU port, multi-platform release pipeline and wheels, Linux CI, and the wave-2 agent merges with their
+  salvage. Hosted `pr-quick-gate` (run `46060955656`) and `release` (run `46060955267`) are green on the integrated head
+  `344123c`; the self-hosted hardware gate has still never completed.
+- Source version bumped across CMake, pyproject, web package and docs. Release notes:
+  `docs/release-notes-1.1.0-rc.2.md`; the next-agent handoff: `docs/roadmap/HANDOFF_NEXT_AGENT.md`.
+- Documentation corrected: README rewritten with honest status and feature matrix; CHANGELOG no longer claims rc.1 is
+  untagged; SECURITY/support-matrix/install state explicitly that rc.1 binaries remain the published ones.
+- Stable `v1.1.0` remains **blocked** by CVE-2026-133710 in the pinned llama.cpp (GHSA-92hv-w2fh-9w89, high) and by
+  owner-gated signing/publishing/clean-machine steps. Web `npm test` re-run in the integration workspace: 46/46.
+
+## 1.1.0-rc.1 (release candidate, 2026-11-27; tag `v1.1.0-rc.1` pushed, GitHub draft with 8 assets)
 
 - Integrated and verified the 41 wave A/B/C commits that were still local: CPU CTest 1054/1054 and Vulkan CTest
   1085/1085 with real models, clang-format clean, clang-tidy 0 findings in 92 TUs, web 46/46.

@@ -12,7 +12,7 @@ attestations enabled, through `pypa/gh-action-pypi-publish` pinned to a full com
    environment name `pypi` (PyPI) / `testpypi` (TestPyPI). Project name: `hcsinfer`.
 3. In the GitHub repository settings, create the environments `pypi` and `testpypi`. Add required reviewers to `pypi`
    (and ideally restrict it to the release branch/tags). No secrets are needed.
-4. Confirm the version in `python/pyproject.toml` (the coordinator bumps `1.1.0rc1` to the release version at release
+4. Confirm the version in `python/pyproject.toml` (the coordinator bumps `1.1.0rc2` to the release version at release
    time) and that the 2FA / account security settings of the PyPI owner are enabled.
 
 ## Publishing a release

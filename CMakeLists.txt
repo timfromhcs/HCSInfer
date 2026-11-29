@@ -5,7 +5,7 @@ cmake_minimum_required(VERSION 3.25)
 project(HCSInfer VERSION 1.1.0 LANGUAGES C CXX)
 # Pre-release label (AGENTS.md 22: core checklist rows are not all PASS, so this is a release candidate, not 1.0.0).
 # Empty it only when the checklist in docs/roadmap/STATUS.md is green. Wheel/npm spell it 1.0.0rc1 / 1.0.0-rc.1.
-set(HCS_VERSION_SUFFIX "-rc.1")  # 1.1.0-rc.1; see docs/release-notes-1.1.0-rc.1.md
+set(HCS_VERSION_SUFFIX "-rc.2")  # 1.1.0-rc.2; see docs/release-notes-1.1.0-rc.2.md
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
