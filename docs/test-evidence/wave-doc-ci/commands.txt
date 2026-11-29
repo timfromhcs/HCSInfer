@@ -11,6 +11,12 @@ python3 tools/check_links.py                     # RED: 1 broken link -> fixed -
 /tmp/kilo2/actionlint -color=false .github/workflows/*.yml   # actionlint 1.7.12, 0 findings (before and after the edit)
 bash -n scripts/verify-posix.sh                  # syntax OK
 python3 -m compileall -q python/src tools        # OK
+python3 -m mypy --config-file python/pyproject.toml python/src python/tests
+                                                 # Success: no issues found in 9 source files
+cd web && npm run build                          # web/dist ready: 12 files, 86744 bytes
+cd web && node tests/e2e/boot.mjs --evidence /workspace/app/artifacts/local-linux/web-boot
+                                                 # PASS: 14/14 (real Chromium, no WebGPU adapter)
+cd /workspace/app
 for f in scripts/*.sh; do bash -n "$f"; done    # OK
 find . (excluding build/external/.git) -name '*.json' -exec jq empty {} \;
                                                  # 3 historical evidence JSON files are not parseable; documented in

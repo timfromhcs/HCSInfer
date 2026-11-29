@@ -5,7 +5,7 @@ tag); `.github/dependabot.yml` proposes weekly bumps as one grouped PR. Every pi
 
 | Workflow | Trigger | What it proves | What it does not prove |
 |---|---|---|---|
-| `pr.yml` (`pr-quick-gate`) | pull request, push to `main` | CPU Release, Debug and **Release static-CRT** (the shipped preset) configure, build and pass every model-free test; format, clang-tidy, web, python, SBOM, version consistency, actionlint | Vulkan/Radeon execution, real models (skipped = NOT RUN) |
+| `pr.yml` (`pr-quick-gate`) | pull request, push to `main` | CPU Release, Debug and **Release static-CRT** (the shipped preset) configure, build and pass every model-free test; format, clang-tidy, web, python, SBOM, version consistency, actionlint, documentation link check | Vulkan/Radeon execution, real models (skipped = NOT RUN) |
 | `pr.yml` POSIX legs | same triggers, plus push to `ci/**` and `release/**` | `linux-gcc`, `linux-clang` (ubuntu-24.04), `linux-arm64` (ubuntu-24.04-arm, preset `linux-arm64-release`), `macos-arm64` (macos-15): configure with Werror ON, build, and the `portable` ctest set (labels `unit`, `contract`, `parser`, `kernel-cpu`, the test presets' filter); `linux-vulkan-smoke`: `linux-release-vulkan` build with the pinned LunarG glslc/spirv-val, then `HCSInfer doctor --json` must enumerate a Vulkan device (Mesa lavapipe) | lavapipe is a CPU Vulkan implementation: no Radeon 680M, no real-model inference (skipped tests = NOT RUN) |
 | `release.yml` | tag `v*`, manual | static CPU + Vulkan EXE, imports, restricted-env run, wheels, web dist, checksums, SBOM, draft release | real hardware, clean machine |
 | `wheels.yml` | called by `release.yml`, manual | platform wheels + sdist (see the file header) | |

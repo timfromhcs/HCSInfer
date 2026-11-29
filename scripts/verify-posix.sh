@@ -52,4 +52,10 @@ run_logged build cmake --build --preset "$PRESET" --parallel "$JOBS"
 run_logged ctest ctest --preset "$PRESET" --output-on-failure
 run_logged web-npm-test npm --prefix web test
 
-record "RESULT=PASS (model-free; real-model/GPU gates NOT RUN)"
+if command -v chromium >/dev/null 2>&1 || command -v google-chrome >/dev/null 2>&1; then
+  run_logged web-boot node web/tests/e2e/boot.mjs --evidence "$EVIDENCE/web-boot"
+else
+  record "SKIP web-boot: no Chromium/Chrome found (NOT RUN)"
+fi
+
+record "RESULT=PASS (model-free; real-model/GPU/WebGPU gates NOT RUN)"
