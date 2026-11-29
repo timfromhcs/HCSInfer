@@ -193,7 +193,13 @@ TEST(DiffusionComponents, SidecarWithParentTraversalIsRejected) {
 TEST(DiffusionComponents, SidecarWithAbsolutePathIsRejected) {
     TempDir t;
     const std::string model = t.write("m.gguf", "x");
-    t.write("m.components.json", R"({"vae": "C:/Windows/notepad.exe"})");
+#ifdef _WIN32
+    const std::string outside = "C:/Windows/notepad.exe";
+#else
+    // A drive-letter string is a *relative* path on POSIX, so use a genuinely absolute path there.
+    const std::string outside = "/etc/passwd";
+#endif
+    t.write("m.components.json", "{\"vae\": \"" + outside + "\"}");
     JobQueue queue;
     DiffusionImageEngine engine(queue);
     LoadRequest lr;

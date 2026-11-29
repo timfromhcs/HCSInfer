@@ -45,7 +45,7 @@ spellings in all config files, and the support matrix now distinguishes verified
 | Windows Vulkan CTest with real models on Radeon 680M | **PASS** | `docs/test-evidence/final-v110/w2-salvage/ctest-vulkan.txt`: 1135/1135, 1456.2 s; 1 skip (`e2e_gui_xss`, no browser) |
 | Format / clang-tidy after the merges | **PASS** | `format-GREEN3.txt` (308 files), `clang-tidy.txt` (0 diagnostics in 94 TUs) |
 | Web demo unit + static security tests, re-run in this workspace | **PASS** | `npm test`: 46/46, 0 failed (Node 24.22.1, npm 11.19.1) |
-| Linux x86_64 CPU port | **PARTIAL PASS** | WSL2 gcc/clang builds, portable ctest 962/963, one real generation (`final-v110/w1-posix/`); native Debian 13 GCC 14.2.0 rc.2 build and portable CTest **998/998, 0 failed** in `docs/test-evidence/local-linux-rc2/` (10 environment skips = NOT RUN). No Linux real-model or GPU run. |
+| Linux x86_64 CPU port | **PARTIAL PASS** | WSL2 gcc/clang builds, portable ctest 962/963, one real generation (`final-v110/w1-posix/`); native Debian 13 GCC 14.2.0 rc.2 build and portable CTest **998/998, 0 failed** in `docs/test-evidence/local-linux-rc2/` (11 environment skips = NOT RUN). No Linux real-model or GPU run. |
 | rc.2 Linux CPU binary (not a release asset) | **PASS (model-free)** | `HCSInfer --version` = `1.1.0-rc.2`, valid `doctor --json`; evidence as above. Windows/Vulkan rc.2 binaries still do not exist. |
 | Radeon 680M real inference, text/vision/SD1.5/FLUX.3 | **PASS** | S0/S2/S5 and w2-salvage evidence with `HCS_TEST_*`; manual runs on the owner's machine |
 | Self-hosted `hardware-nightly-release` | **NOT RUN** | public GitHub API: run `46253725824` queued, `46136285889` cancelled; never completed |
