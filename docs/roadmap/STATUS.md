@@ -23,6 +23,8 @@ The evidence and commands are in `docs/test-evidence/final-s6/`.
 | Stable `v1.1.0` security gate | **BLOCKED** | CVE-2026-133710 / GHSA-92hv-w2fh-9w89 (high): llama.cpp `hrm_text` loader integer overflow; confirmed via GitHub advisory API; unresolved in `docs/test-evidence/final-v110/w2-release/osv-gate.json` |
 | Self-hosted hardware gate | **NOT RUN** | public GitHub API: `hardware-nightly-release` run `46253725824` queued, `46136285889` cancelled; never completed |
 | rc.2 build, full CTest, package, checksums | **NOT RUN** | this container has no MSVC/CMake/Python and no model files; version bump is source-only. The rc.1 draft release has 8 verified assets |
+| Merge into local `main` | **PASS** | `git checkout main && git merge --ff-only kilo/soft-axiom-kty`: fast-forward to commit `7b31a3b`; `main` is ahead of `origin/main` by 34 commits; no force-push |
+| Push to `origin/main` / tag / GitHub release | **BLOCKED** | GH_TOKEN invalid in this environment (no push, tag or release mutation attempted); owner action |
 | Publishing / signing / PyPI / Vercel | **BLOCKED** | owner-gated; GH_TOKEN invalid in this environment (no push or release mutation attempted) |
 
 Documentation delivered in the same change: rewritten honest [`README.md`](../../README.md), rc.2 release notes
