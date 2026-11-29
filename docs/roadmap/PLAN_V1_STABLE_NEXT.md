@@ -1,5 +1,8 @@
 # HCSInfer: Plan bis zur nächsten großen stabilen Version (V1.1-stable)
 
+> **Historischer Schnappschuss (2026-11-25).** Branch-, Commit- und Versionsangaben unten sind der Stand bei
+> Planbeginn. Aktuell: [`STATUS.md`](STATUS.md) und [`HANDOFF_NEXT_AGENT.md`](HANDOFF_NEXT_AGENT.md).
+
 Stand: 2026-11-25, Basis `main` = `origin/main` = `0853143` (1.0.0-rc.1 + Audit-Fixes). Die beiden Seiten-Branches
 (`claude/flux3-agent-engine-v1-665ab0`, `claude/repo-analysis-v1-stable-80f8d6`) haben 0 eigene Commits gegenüber `main`
 (nur uncommittete Reste in den Worktrees, 38 bzw. 6 Dateien, werden nicht angefasst). Dieses Dokument ersetzt nichts in

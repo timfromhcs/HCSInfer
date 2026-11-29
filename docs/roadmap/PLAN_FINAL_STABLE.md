@@ -1,5 +1,10 @@
 # HCSInfer: Endplan ab 2026-11-27 bis zum stabilen Release (S0–S5)
 
+> **Historischer Schnappschuss (2026-11-27).** Die Branch-, Commit- und Versionszahlen unten beschreiben den Stand
+> bei Planbeginn und sind nicht mehr aktuell. Verbindlich ist [`STATUS.md`](STATUS.md); die ausführbare Liste für den
+> Folgestand ist [`HANDOFF_NEXT_AGENT.md`](HANDOFF_NEXT_AGENT.md). Dieser Plan wird nicht gelöscht, damit die
+> S0–S5-Entscheidungen nachvollziehbar bleiben.
+
 Stand: 2026-11-27. Dieser Plan ersetzt keine bestehende Datei; er ist die **ausführbare Arbeitsliste** für den
 Zustand nach den Wellen A/B/C. Verbindlich sind `AGENTS.md` (insbesondere §27), die Gates in `STATUS.md` und die
 Evidence-Regel: kein PASS ohne Artefakt, kein Fake-PASS aus einem Mock, `BLOCKED`/`NOT RUN` bleiben sichtbar.

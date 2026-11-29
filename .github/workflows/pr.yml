@@ -274,6 +274,8 @@ jobs:
         run: |
           python -m build python --outdir dist
           python -m twine check dist/*
+      - name: Documentation link check
+        run: python tools/check_links.py
 
   supply-chain:
     name: SBOM generation + schema sanity
