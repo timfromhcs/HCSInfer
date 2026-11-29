@@ -16,9 +16,11 @@ GCC 14.2.0, CMake 3.31.6, 2 CPUs), **not** the owner's Windows/Radeon machine an
 | rc.2 binary identity | PASS | `HCSInfer --version` = `HCSInfer 1.1.0-rc.2`; `doctor --json` valid JSON (`local-linux-rc2/doctor.json`) |
 | Portable CTest (`unit|contract|parser|kernel-cpu`) | PASS | `ctest-portable.txt`: 998/998, 0 failed, 11 skips = NOT RUN (GPU heap, ORT real runtime/model, Windows-only socket audits), 64.14 s |
 | Full CTest (all labels) | PASS (red -> green) | `local-linux-rc2/ctest-full-RED.txt`: 1/1051 failed (Windows-only absolute-path test fixture on POSIX); fixed in test data, no assertion weakened; `ctest-full-GREEN.txt`: **1051/1051, 0 failed**, 49 skips = NOT RUN; root cause in `local-linux-rc2/full-ctest-fix.md` |
+| Clang 19 second compiler | PASS | `local-linux-rc2/{configure-clang,build-clang,ctest-clang-portable}.txt`: 512/512 build steps, portable CTest 998/998; 0 warnings in HCS `src/`/`tests/` (20 upstream warnings only) |
+| `scripts/verify-posix.sh` end-to-end | PASS | `local-linux-rc2/verify-posix-status.txt`: configure/build/CTest/web unit/headless boot all PASS |
 | Web unit tests / headless boot / dist | PASS | 46/46; 14/14 with real Chromium; `npm run build` 12 files; WebGPU inference NOT RUN |
 | Python unit tests / mypy --strict | PASS | 5 passed, 1 skipped (needs a real EXE); 0 type issues in 9 files |
-| Docs link check / actionlint / shell + Python syntax | PASS (red -> green) | one broken evidence link fixed; 125 markdown files, 0 broken links; actionlint 1.7.12, 0 findings |
+| Docs link check / actionlint / shell + Python syntax | PASS (red -> green) | one broken evidence link fixed; 127 markdown files, 0 broken links; actionlint 1.7.12, 0 findings |
 | JSON artifact audit | PARTIAL (documented) | three historical evidence `*.json` files are truncated/concatenated; listed in `docs/test-evidence/README.md`, left unchanged |
 | rc.2 Windows/Vulkan binaries, real models, Radeon, packaging, publish | NOT RUN / BLOCKED | no MSVC, GPU, model files or owner approval in this container; stable `v1.1.0` still blocked by CVE-2026-133710 |
 

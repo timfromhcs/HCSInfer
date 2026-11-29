@@ -16,3 +16,9 @@ cd web && node tests/e2e/boot.mjs --evidence /workspace/app/artifacts/local-linu
                                                  # 14/14 PASS with real Chromium; WebGPU inference NOT RUN
 python3 tools/check_links.py                     # 125 markdown files, 0 broken
 /tmp/kilo2/actionlint -color=false .github/workflows/*.yml   # 0 findings
+cmake --preset linux-clang-release && cmake --build --preset linux-clang-release --parallel 3
+                                                 # clang 19: 512/512, BUILD_EXIT=0
+ctest --preset linux-clang-release --output-on-failure
+                                                 # 100% tests passed, 0 failed out of 998
+scripts/verify-posix.sh                           # all six steps PASS (verify-posix-status.txt)
+

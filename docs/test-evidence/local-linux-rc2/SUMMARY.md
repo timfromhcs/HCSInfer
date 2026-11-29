@@ -13,6 +13,8 @@ This is a **model-free** verification performed in a Debian 13 cloud container. 
 | `doctor --json` | PASS | `doctor.json`, exit 0, valid JSON (CPU features, memory, OS and device data from the real host; unknown values stay unknown) |
 | Portable CTest (`unit|contract|parser|kernel-cpu`) | **PASS** | `ctest-portable.txt`: **998/998 passed, 0 failed**, 64.14 s total; 11 skips = NOT RUN (GPU heap probe without Vulkan, 5 ONNX Runtime real-runtime/model tests without env vars, 5 Windows-only API socket audits), no assertion was weakened |
 | Full CTest (all labels, `-j2`, 180 s/test) | **PASS (red -> green)** | `ctest-full-RED.txt`: 1 failure of 1051 (`DiffusionComponents.SidecarWithAbsolutePathIsRejected`, Windows-only absolute-path fixture on POSIX); fixed at the root cause in the test data (see `full-ctest-fix.md`); `ctest-full-GREEN.txt`: **1051/1051 passed, 0 failed**, 49 environment skips = NOT RUN |
+| Clang 19 second compiler | **PASS** | `configure-clang.txt`, `build-clang.txt` (512/512, exit 0), `ctest-clang-portable.txt` (**998/998, 0 failed**). 20 compiler warnings, all from upstream stable-diffusion.cpp/thirdparty; 0 in `src/` or `tests/`. Binary prints `1.1.0-rc.2`. |
+| `scripts/verify-posix.sh` end-to-end | **PASS** | `verify-posix-status.txt`: all six steps (configure, build, portable CTest, web unit tests, headless web boot) PASS; only model-free gates claimed |
 | Web unit tests / headless boot / dist / Python unit + mypy / links / actionlint | PASS | see `docs/test-evidence/wave-doc-ci/SUMMARY.md` |
 
 The build was started at source commit `f6216fe`; the follow-up commit `1f74301` changed only documentation, the CI
