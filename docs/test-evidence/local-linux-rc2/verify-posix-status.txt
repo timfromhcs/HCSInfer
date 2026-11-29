@@ -1,0 +1,11 @@
+RUN configure: cmake --preset linux-gcc-release
+PASS configure
+RUN build: cmake --build --preset linux-gcc-release --parallel 4
+PASS build
+RUN ctest: ctest --preset linux-gcc-release --output-on-failure
+PASS ctest
+RUN web-npm-test: npm --prefix web test
+PASS web-npm-test
+RUN web-boot: node web/tests/e2e/boot.mjs --evidence /workspace/app/artifacts/verify-posix/web-boot
+PASS web-boot
+RESULT=PASS (model-free; real-model/GPU/WebGPU gates NOT RUN)

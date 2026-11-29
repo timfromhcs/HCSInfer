@@ -1,0 +1,666 @@
+[0/2] Re-checking globbed directories...
+[1/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+[2/512] Building C object external/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+[3/512] Building C object external/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+[4/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+[5/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+[6/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+[7/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o
+[8/512] Building C object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
+[9/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
+[10/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+[11/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
+[12/512] Building C object external/llama.cpp/ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+[13/512] Linking CXX static library lib/libggml-base.a
+[14/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
+[15/512] Building C object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
+[16/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
+[17/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
+[18/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o
+[19/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
+[20/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
+[21/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
+[22/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o
+[23/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
+[24/512] Building C object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/x86/quants.c.o
+[25/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/x86/repack.cpp.o
+[26/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/llamafile/sgemm.cpp.o
+[27/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/lifecycle.cpp.o
+[28/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/logger.cpp.o
+[29/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/fs_util.cpp.o
+[30/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/path_guard.cpp.o
+[31/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/memory_budget.cpp.o
+[32/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
+[33/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/job_queue.cpp.o
+[34/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/gguf_probe.cpp.o
+[35/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/settings.cpp.o
+[36/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/state_dir.cpp.o
+[37/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/model_registry.cpp.o
+[38/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/benchmark.cpp.o
+[39/512] Building C object _deps/lz4-build/CMakeFiles/lz4_static.dir/__/__/lib/lz4file.c.o
+[40/512] Building C object _deps/lz4-build/CMakeFiles/lz4_static.dir/__/__/lib/lz4frame.c.o
+[41/512] Building CXX object src/core/CMakeFiles/hcs_core.dir/safetensors_probe.cpp.o
+[42/512] Building C object _deps/lz4-build/CMakeFiles/lz4_static.dir/__/__/lib/xxhash.c.o
+[43/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/debug.c.o
+[44/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/entropy_common.c.o
+[45/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/error_private.c.o
+[46/512] Building C object _deps/lz4-build/CMakeFiles/lz4_static.dir/__/__/lib/lz4.c.o
+[47/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/fse_decompress.c.o
+[48/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/pool.c.o
+[49/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/threading.c.o
+[50/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/xxhash.c.o
+[51/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/common/zstd_common.c.o
+[52/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/fse_compress.c.o
+[53/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/hist.c.o
+[54/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/huf_compress.c.o
+[55/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_compress_literals.c.o
+[56/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_compress_sequences.c.o
+[57/512] Building C object _deps/lz4-build/CMakeFiles/lz4_static.dir/__/__/lib/lz4hc.c.o
+[58/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_compress_superblock.c.o
+[59/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_compress.c.o
+[60/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_double_fast.c.o
+[61/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_fast.c.o
+[62/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_ldm.c.o
+[63/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_preSplit.c.o
+[64/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstdmt_compress.c.o
+[65/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_opt.c.o
+[66/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/decompress/zstd_ddict.c.o
+[67/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/decompress/zstd_decompress.c.o
+[68/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/decompress/huf_decompress.c.o
+[69/512] Building ASM object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/decompress/huf_decompress_amd64.S.o
+[70/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/dictBuilder/cover.c.o
+[71/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/decompress/zstd_decompress_block.c.o
+[72/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/compress/zstd_lazy.c.o
+[73/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/dictBuilder/divsufsort.c.o
+[74/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/dictBuilder/fastcover.c.o
+[75/512] Building C object _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/__/__/__/lib/dictBuilder/zdict.c.o
+[76/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o
+[77/512] Linking CXX static library lib/libggml-cpu.a
+[78/512] Linking CXX static library lib/libhcs_core.a
+[79/512] Building CXX object external/llama.cpp/ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o
+[80/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/cpu_info.cpp.o
+[81/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/doctor.cpp.o
+[82/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/system_info.cpp.o
+[83/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/gpu_info.cpp.o
+[84/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/dynlib.cpp.o
+[85/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/vulkan_info.cpp.o
+[86/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/storage_info.cpp.o
+[87/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/caps.cpp.o
+[88/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/memory_probe.cpp.o
+[89/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/planner.cpp.o
+[90/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/report_format.cpp.o
+[91/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/caps_json.cpp.o
+[92/512] Building CXX object src/storage/CMakeFiles/hcs_storage.dir/sha256.cpp.o
+[93/512] Building CXX object src/storage/CMakeFiles/hcs_storage.dir/codec.cpp.o
+[94/512] Building CXX object src/storage/CMakeFiles/hcs_storage.dir/file_source.cpp.o
+[95/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/kernel_profile.cpp.o
+[96/512] Building CXX object src/hardware/CMakeFiles/hcs_hardware.dir/planner_json.cpp.o
+[97/512] Building CXX object src/storage/CMakeFiles/hcs_storage.dir/hcsmodel.cpp.o
+[98/512] Building CXX object src/storage/CMakeFiles/hcs_storage.dir/gguf.cpp.o
+[99/512] Building CXX object src/storage/CMakeFiles/hcs_storage.dir/stream.cpp.o
+[100/512] Building CXX object src/storage/CMakeFiles/hcs_storage.dir/model_reader.cpp.o
+[101/512] Linking C static library lib/liblz4.a
+[102/512] Building CXX object src/storage/CMakeFiles/hcs_storage.dir/writer.cpp.o
+[103/512] Linking C static library lib/libzstd.a
+[104/512] Linking CXX static library lib/libggml.a
+[105/512] Building CXX object src/storage/CMakeFiles/hcs_storage.dir/vault_prefetch.cpp.o
+[106/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_11_cxx.cxx.o
+[107/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_10_cxx.cxx.o
+[108/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx.o
+[109/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx.o
+[110/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx.o
+[111/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx.o
+[112/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx.o
+[113/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx.o
+[114/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx.o
+[115/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx.o
+[116/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama.cpp.o
+[117/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx.o
+[118/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx.o
+[119/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-arch.cpp.o
+[120/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-adapter.cpp.o
+[121/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-batch.cpp.o
+[122/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-cparams.cpp.o
+[123/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-chat.cpp.o
+[124/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-context.cpp.o
+[125/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-hparams.cpp.o
+[126/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-graph.cpp.o
+[127/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-impl.cpp.o
+[128/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-io.cpp.o
+[129/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-grammar.cpp.o
+[130/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o
+[131/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o
+[132/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o
+[133/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o
+[134/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-memory.cpp.o
+[135/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-moe-cache.cpp.o
+[136/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o
+[137/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o
+[138/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o
+[139/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o
+[140/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-mmap.cpp.o
+[141/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o
+[142/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o
+[143/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-model-saver.cpp.o
+[144/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-model-loader.cpp.o
+[145/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-quant.cpp.o
+[146/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-sampler.cpp.o
+[147/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-model.cpp.o
+[148/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/llama-vocab.cpp.o
+[149/512] Building CXX object external/llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/hash.cpp.o
+[150/512] Building C object external/llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/xxhash/xxhash.c.o
+[151/512] Building CXX object external/llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/sha1/sha1.c.o
+[152/512] Building C object external/llama.cpp/vendor/hash/CMakeFiles/vendor-hash.dir/sha256/sha256.c.o
+[153/512] Linking CXX static library lib/libhcs_hardware.a
+[154/512] Linking CXX static library lib/libhcs_storage.a
+[155/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/unicode.cpp.o
+[156/512] Building CXX object src/lora/CMakeFiles/hcs_lora.dir/lora_library.cpp.o
+[157/512] Linking CXX static library lib/libvendor-hash.a
+[158/512] Building CXX object external/llama.cpp/src/CMakeFiles/llama.dir/unicode-data.cpp.o
+[159/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/Unity/unity_4_cxx.cxx.o
+[160/512] Linking CXX static library lib/libllama.a
+[161/512] Building CXX object src/telemetry/CMakeFiles/hcs_telemetry.dir/resource_probe.cpp.o
+[162/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/Unity/unity_3_cxx.cxx.o
+[163/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/Unity/unity_2_cxx.cxx.o
+[164/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/Unity/unity_1_cxx.cxx.o
+[165/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/Unity/unity_0_cxx.cxx.o
+[166/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/mtmd-audio.cpp.o
+[167/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/mtmd-image.cpp.o
+[168/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/mtmd.cpp.o
+[169/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/mtmd-helper-gen.cpp.o
+[170/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/mtmd-helper.cpp.o
+[171/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/mtmd-subcontext.cpp.o
+[172/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/mtmd-graph.cpp.o
+[173/512] Building CXX object external/llama.cpp/tools/mtmd/CMakeFiles/mtmd.dir/mtmd-model.cpp.o
+[174/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/api/api.cpp.o
+[175/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/api/tensor.cpp.o
+[176/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/api/options.cpp.o
+[177/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/api/result.cpp.o
+[178/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/conditioning/wan_audio.cpp.o
+[179/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/config.cpp.o
+[180/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/conditioning/prompt_input.cpp.o
+[181/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/compute_workspace.cpp.o
+[182/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/backend_fit.cpp.o
+[183/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/cpu/int8.cpp.o
+[184/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/cpu/modulate.cpp.o
+[185/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/cpu/registration.cpp.o
+[186/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/cpu/rope.cpp.o
+[187/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/cpu/w4.cpp.o
+[188/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/ggml_compat.cpp.o
+[189/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/convert.cpp.o
+[190/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/ggml_extend.cpp.o
+[191/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/ggml_extensions.cpp.o
+[192/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/execution_engine.cpp.o
+[193/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/ggml_extend_backend.cpp.o
+[194/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/ggml_runner.cpp.o
+[195/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/ggml_graph_cut.cpp.o
+[196/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/option_types.cpp.o
+[197/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/ggml_tensor_utils.cpp.o
+/workspace/app/external/stable-diffusion.cpp/src/core/ggml_tensor_utils.cpp:97:13: warning: using integer absolute value function 'abs' when argument is of floating point type [-Wabsolute-value]
+   97 |         if (abs(a_value - b_value) > gap) {
+      |             ^
+/workspace/app/external/stable-diffusion.cpp/src/core/ggml_tensor_utils.cpp:97:13: note: use function 'std::abs' instead
+   97 |         if (abs(a_value - b_value) > gap) {
+      |             ^~~
+      |             std::abs
+1 warning generated.
+[198/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/parallel.cpp.o
+[199/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/layer_split_partition.cpp.o
+[200/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/pe_cache.cpp.o
+[201/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/probe/conv_direct.cpp.o
+[202/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/probe/backend_probe.cpp.o
+[203/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/regex.cpp.o
+[204/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/probe/flash_attn.cpp.o
+[205/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/runner_cache.cpp.o
+[206/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/segment_weight_pipeline.cpp.o
+[207/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/segment_graph_bindings.cpp.o
+[208/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/core/util.cpp.o
+[209/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/extensions/photomaker_extension.cpp.o
+[210/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/detailer.cpp.o
+[211/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/adapter/lora_ops.cpp.o
+[212/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/extensions/pulid_extension.cpp.o
+[213/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/generation_info.cpp.o
+[214/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/anima.cpp.o
+[215/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/ernie_image.cpp.o
+[216/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/boogu_image.cpp.o
+[217/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/fibo2.cpp.o
+[218/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/flux2.cpp.o
+[219/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/flux.cpp.o
+[220/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/hidream_o1.cpp.o
+[221/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/flux3.cpp.o
+[222/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/hunyuan_video.cpp.o
+[223/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/ideogram4.cpp.o
+[224/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/iris.cpp.o
+[225/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/krea2.cpp.o
+[226/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/lens.cpp.o
+[227/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/lingbot_video.cpp.o
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/integrations/lingbot_video.cpp:1:
+/workspace/app/external/stable-diffusion.cpp/src/model/diffusion/lingbot_video.hpp:373:22: warning: 'forward' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  373 |         ggml_tensor* forward(GGMLRunnerContext* ctx, ggml_tensor* x) {
+      |                      ^
+/workspace/app/external/stable-diffusion.cpp/src/model/common/ggml_block.hpp:133:26: note: overridden virtual function is here
+  133 |     virtual ggml_tensor* forward(GGMLRunnerContext* ctx, ggml_tensor* x) = 0;
+      |                          ^
+1 warning generated.
+[228/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/llada_image.cpp.o
+[229/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/ltxav.cpp.o
+[230/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/longcat.cpp.o
+[231/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/mage_flow.cpp.o
+[232/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/ming_image.cpp.o
+[233/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/minit2i.cpp.o
+[234/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/minimax_h3.cpp.o
+[235/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/moss_image.cpp.o
+[236/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/pixart.cpp.o
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/integrations/pixart.cpp:3:
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/vae/auto_encoder_kl.hpp:6:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:403:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  403 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/integrations/pixart.cpp:3:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/auto_encoder_kl.hpp:70:10: warning: 'init_params' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   70 |     void init_params(ggml_context* ctx, const String2TensorStorage& tensor_storage_map = {}, const std::string prefix = "") {
+      |          ^
+/workspace/app/external/stable-diffusion.cpp/src/model/common/ggml_block.hpp:48:18: note: overridden virtual function is here
+   48 |     virtual void init_params(ggml_context* ctx, const String2TensorStorage& tensor_storage_map = {}, const std::string prefix = "") {}
+      |                  ^
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/integrations/pixart.cpp:3:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/auto_encoder_kl.hpp:839:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  839 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+3 warnings generated.
+[237/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/pid.cpp.o
+[238/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/sd.cpp.o
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/integrations/sd.cpp:4:
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/vae/auto_encoder_kl.hpp:6:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:403:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  403 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/integrations/sd.cpp:4:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/auto_encoder_kl.hpp:70:10: warning: 'init_params' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   70 |     void init_params(ggml_context* ctx, const String2TensorStorage& tensor_storage_map = {}, const std::string prefix = "") {
+      |          ^
+/workspace/app/external/stable-diffusion.cpp/src/model/common/ggml_block.hpp:48:18: note: overridden virtual function is here
+   48 |     virtual void init_params(ggml_context* ctx, const String2TensorStorage& tensor_storage_map = {}, const std::string prefix = "") {}
+      |                  ^
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/integrations/sd.cpp:4:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/auto_encoder_kl.hpp:839:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  839 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+3 warnings generated.
+[239/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/sd3.cpp.o
+[240/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/qwen_image.cpp.o
+[241/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/sensenova_u1.cpp.o
+[242/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/wan.cpp.o
+[243/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_io/gguf_io.cpp.o
+[244/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_io/pickle_io.cpp.o
+[245/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_io/safetensors_io.cpp.o
+[246/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/z_image.cpp.o
+[247/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_io/torch_zip_io.cpp.o
+[248/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model/integrations/z_image_l2p.cpp.o
+[249/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_io/torch_legacy_io.cpp.o
+[250/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_loader_files.cpp.o
+[251/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_manager_files.cpp.o
+[252/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_manager.cpp.o
+[253/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_loader.cpp.o
+[254/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_manager_prefetch.cpp.o
+[255/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/model_registry.cpp.o
+[256/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/name_conversion.cpp.o
+[257/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/pipeline/image_upscale.cpp.o
+[258/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/pipeline/image.cpp.o
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/image.cpp:13:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:403:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  403 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+1 warning generated.
+[259/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/pipeline/relay_vsr.cpp.o
+[260/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/pipeline/request.cpp.o
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/request.cpp:13:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:403:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  403 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+1 warning generated.
+[261/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/pipeline/diffusion_engine.cpp.o
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/diffusion_engine.cpp:52:
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/vae/ltx_vae.hpp:15:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:403:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  403 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/diffusion_engine.cpp:52:
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/vae/ltx_vae.hpp:16:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/wan_vae.hpp:1431:13: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+ 1431 |         int get_encoder_output_channels(int input_channels) {
+      |             ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+2 warnings generated.
+[262/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/pipeline/seedvr2.cpp.o
+[263/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/pipeline/video_upscale.cpp.o
+[264/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/runtime/audio_processing.cpp.o
+[265/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/runtime/guidance.cpp.o
+[266/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/pipeline/model_builders.cpp.o
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/model_builders.cpp:16:
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/vae/auto_encoder_kl.hpp:6:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:403:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  403 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/model_builders.cpp:16:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/auto_encoder_kl.hpp:70:10: warning: 'init_params' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   70 |     void init_params(ggml_context* ctx, const String2TensorStorage& tensor_storage_map = {}, const std::string prefix = "") {
+      |          ^
+/workspace/app/external/stable-diffusion.cpp/src/model/common/ggml_block.hpp:48:18: note: overridden virtual function is here
+   48 |     virtual void init_params(ggml_context* ctx, const String2TensorStorage& tensor_storage_map = {}, const std::string prefix = "") {}
+      |                  ^
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/model_builders.cpp:16:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/auto_encoder_kl.hpp:839:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  839 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/model_builders.cpp:17:
+In file included from /workspace/app/external/stable-diffusion.cpp/src/model/vae/hunyuan_vae.hpp:13:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/wan_vae.hpp:1431:13: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+ 1431 |         int get_encoder_output_channels(int input_channels) {
+      |             ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/model_builders.cpp:23:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/tae.hpp:795:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  795 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/model_builders.cpp:23:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/tae.hpp:879:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  879 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+6 warnings generated.
+[267/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/runtime/image_preprocess.cpp.o
+[268/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/pipeline/video.cpp.o
+In file included from /workspace/app/external/stable-diffusion.cpp/src/pipeline/video.cpp:19:
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:403:9: warning: 'get_encoder_output_channels' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  403 |     int get_encoder_output_channels(int input_channels) {
+      |         ^
+/workspace/app/external/stable-diffusion.cpp/src/model/vae/vae.hpp:200:17: note: overridden virtual function is here
+  200 |     virtual int get_encoder_output_channels(int input_channels) = 0;
+      |                 ^
+1 warning generated.
+[269/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/runtime/imatrix.cpp.o
+[270/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/runtime/tiling.cpp.o
+[271/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/runtime/sample-cache.cpp.o
+[272/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/bpe_tokenizer.cpp.o
+[273/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/clip_tokenizer.cpp.o
+[274/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/gemma_tokenizer.cpp.o
+[275/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/stable-diffusion.cpp.o
+[276/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/qwen2_tokenizer.cpp.o
+[277/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/sensenova_u1_tokenizer.cpp.o
+[278/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/mistral_tokenizer.cpp.o
+[279/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/tokenize_util.cpp.o
+[280/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/hf_tokenizer.cpp.o
+[281/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/tokenizer_config.cpp.o
+[282/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/tokenizer.cpp.o
+[283/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/t5_unigram_tokenizer.cpp.o
+[284/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/version.cpp.o
+[285/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/zip.dir/zip.c.o
+In file included from /workspace/app/external/stable-diffusion.cpp/thirdparty/zip.c:40:
+/workspace/app/external/stable-diffusion.cpp/thirdparty/miniz.h:4988:9: warning: Using fopen, ftello, fseeko, stat() etc. path for file I/O - this path may not support large files. [-W#pragma-messages]
+ 4988 | #pragma message(                                                               \
+      |         ^
+1 warning generated.
+[286/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/ascii.c.o
+[287/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/regcomp.c.o
+[288/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/upscaler.cpp.o
+[289/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/regerror.c.o
+[290/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/regenc.c.o
+[291/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/regexec.c.o
+[292/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/st.c.o
+[293/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/unicode.c.o
+[294/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/unicode_fold1_key.c.o
+[295/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/unicode_fold2_key.c.o
+[296/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/regparse.c.o
+[297/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/unicode_unfold_key.c.o
+[298/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/unicode_fold3_key.c.o
+[299/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/onig.dir/oniguruma/utf8.c.o
+[300/512] Embedding GUI assets
+[301/512] Linking CXX static library lib/libhcs_lora.a
+[302/512] Building C object external/stable-diffusion.cpp/thirdparty/CMakeFiles/sd-utf8proc.dir/utf8proc/utf8proc.c.o
+[303/512] Linking CXX static library lib/libhcs_telemetry.a
+[304/512] Building CXX object src/scheduler/CMakeFiles/hcs_scheduler.dir/admission.cpp.o
+[305/512] Linking CXX static library lib/libmtmd.a
+[306/512] Building CXX object src/engines/llama/CMakeFiles/hcs_engine_llama.dir/llama_engine.cpp.o
+[307/512] Building CXX object src/engines/upscale/CMakeFiles/hcs_upscale.dir/tiling.cpp.o
+[308/512] Building CXX object src/engines/upscale/CMakeFiles/hcs_upscale.dir/resample.cpp.o
+[309/512] Building CXX object src/engines/diffusion/CMakeFiles/hcs_engine_diffusion.dir/diffusion_engine.cpp.o
+[310/512] Building CXX object src/engines/upscale/CMakeFiles/hcs_upscale.dir/png_codec.cpp.o
+[311/512] Building CXX object src/gui/CMakeFiles/hcs_gui.dir/gui_assets.cpp.o
+[312/512] Building CXX object src/gui/CMakeFiles/hcs_gui.dir/__/__/generated/gui/gui_assets_data.cpp.o
+[313/512] Linking CXX static library lib/libhcs_scheduler.a
+[314/512] Linking CXX static library lib/libhcs_engine_llama.a
+[315/512] Linking CXX static library lib/libhcs_gui.a
+[316/512] Building CXX object src/engines/upscale/CMakeFiles/hcs_upscale.dir/ort_engine.cpp.o
+[317/512] Linking CXX static library lib/libhcs_upscale.a
+[318/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/control_plane.cpp.o
+[319/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/http_api.cpp.o
+[320/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/json_schema.cpp.o
+[321/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/runtime.cpp.o
+[322/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/control_plane_vision.cpp.o
+[323/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/http_server.cpp.o
+[324/512] Building CXX object external/stable-diffusion.cpp/CMakeFiles/stable-diffusion.dir/src/tokenizers/vocab/vocab.cpp.o
+[325/512] Linking CXX static library lib/libstable-diffusion.a
+[326/512] Linking CXX static library lib/libhcs_engine_diffusion.a
+[327/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/image_probe.cpp.o
+[328/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/control_plane_benchmark.cpp.o
+[329/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/data_uri.cpp.o
+[330/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/control_plane_image.cpp.o
+[331/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/chat_tools.cpp.o
+[332/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/llama_stream_adapter.cpp.o
+[333/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/diffusion_default_engine.cpp.o
+[334/512] Building CXX object src/merge/CMakeFiles/hcs_merge.dir/math.cpp.o
+[335/512] Building CXX object src/merge/CMakeFiles/hcs_merge.dir/tensor_file.cpp.o
+[336/512] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[337/512] Building CXX object src/api/CMakeFiles/hcs_api.dir/http_client.cpp.o
+[338/512] Building CXX object src/process/CMakeFiles/hcs_process.dir/child_process.cpp.o
+[339/512] Building CXX object src/process/CMakeFiles/hcs_process.dir/launcher.cpp.o
+[340/512] Building CXX object src/train/CMakeFiles/hcs_train.dir/eval_gate.cpp.o
+[341/512] Building CXX object src/merge/CMakeFiles/hcs_merge.dir/merge.cpp.o
+[342/512] Building CXX object src/train/CMakeFiles/hcs_train.dir/dataset_validator.cpp.o
+[343/512] Building CXX object src/train/CMakeFiles/hcs_train.dir/pipeline.cpp.o
+[344/512] Building CXX object src/train/CMakeFiles/hcs_train.dir/eval_report.cpp.o
+[345/512] Building CXX object src/train/CMakeFiles/hcs_train.dir/adapter_book.cpp.o
+[346/512] Building CXX object src/train/CMakeFiles/hcs_train.dir/chat_template.cpp.o
+[347/512] Building CXX object src/train/CMakeFiles/hcs_train.dir/rsi_loop.cpp.o
+[348/512] Linking CXX static library lib/libhcs_api.a
+[349/512] Building CXX object src/mcp/CMakeFiles/hcs_mcp.dir/stdio.cpp.o
+[350/512] Building CXX object src/train/CMakeFiles/hcs_train.dir/dataset_prep.cpp.o
+[351/512] Building CXX object tests/unit/process/CMakeFiles/hcs_child_probe.dir/child_probe.cpp.o
+[352/512] Linking CXX static library lib/libgtest.a
+[353/512] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[354/512] Linking CXX static library lib/libhcs_merge.a
+[355/512] Linking CXX static library lib/libhcs_process.a
+[356/512] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o
+[357/512] Building CXX object src/agent/CMakeFiles/hcs_agent.dir/sandbox_policy.cpp.o
+[358/512] Building CXX object src/agent/CMakeFiles/hcs_agent.dir/agent_redact.cpp.o
+[359/512] Building CXX object src/mcp/CMakeFiles/hcs_mcp.dir/mcp_server.cpp.o
+[360/512] Building CXX object src/agent/CMakeFiles/hcs_agent.dir/agent_config.cpp.o
+[361/512] Building CXX object src/agent/CMakeFiles/hcs_agent.dir/event_parser.cpp.o
+[362/512] Linking CXX static library lib/libhcs_train.a
+[363/512] Building CXX object src/kernels/cpu/CMakeFiles/hcs_kernels_cpu.dir/gemv_q8_0.cpp.o
+[364/512] Building CXX object src/agent/CMakeFiles/hcs_agent.dir/tool_audit.cpp.o
+[365/512] Building CXX object src/kernels/cpu/CMakeFiles/hcs_kernels_cpu.dir/oracle.cpp.o
+[366/512] Linking CXX static library lib/libhcs_mcp.a
+[367/512] Building CXX object src/kernels/cpu/CMakeFiles/hcs_kernels_cpu.dir/cpu_baseline.cpp.o
+[368/512] Building CXX object src/cli/CMakeFiles/hcs_cli.dir/cache_cmd.cpp.o
+[369/512] Building CXX object src/agent/CMakeFiles/hcs_agent.dir/session_manager.cpp.o
+[370/512] Building CXX object src/cli/CMakeFiles/hcs_cli.dir/cli.cpp.o
+[371/512] Building CXX object src/cli/CMakeFiles/hcs_cli.dir/chat_cmd.cpp.o
+[372/512] Building CXX object src/cli/CMakeFiles/hcs_cli.dir/upscale_cmd.cpp.o
+[373/512] Building CXX object src/cli/CMakeFiles/hcs_cli.dir/image_cmd.cpp.o
+[374/512] Building CXX object src/cli/CMakeFiles/hcs_cli.dir/vision_cmd.cpp.o
+[375/512] Building CXX object src/cli/CMakeFiles/hcs_cli.dir/train_cmd.cpp.o
+[376/512] Building CXX object src/cli/CMakeFiles/hcs_cli.dir/benchmark_cmd.cpp.o
+[377/512] Linking CXX executable bin/hcs_child_probe
+[378/512] Linking CXX static library lib/libgmock.a
+[379/512] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o
+[380/512] Linking CXX static library lib/libgtest_main.a
+[381/512] Building CXX object src/cli/CMakeFiles/hcs_cli.dir/models_remote_cmd.cpp.o
+[382/512] Linking CXX static library lib/libhcs_agent.a
+[383/512] Linking CXX static library lib/libhcs_kernels_cpu.a
+[384/512] Building CXX object src/cli/CMakeFiles/hcs_cli.dir/merge_cmd.cpp.o
+[385/512] Linking CXX static library lib/libhcs_cli.a
+[386/512] Building CXX object src/app/CMakeFiles/hcsinfer.dir/main.cpp.o
+[387/512] Building CXX object tests/unit/agent/CMakeFiles/hcs_test_agent.dir/test_sandbox_policy.cpp.o
+[388/512] Building CXX object src/storage/CMakeFiles/hcs_storage_bench.dir/__/__/tools/benchmark-runner/storage_bench.cpp.o
+[389/512] Building CXX object tests/unit/agent/CMakeFiles/hcs_test_agent.dir/test_agent_redact.cpp.o
+[390/512] Building CXX object tests/unit/agent/CMakeFiles/hcs_test_agent.dir/test_agent_config.cpp.o
+[391/512] Building CXX object tests/unit/agent/CMakeFiles/hcs_test_agent.dir/test_tool_audit.cpp.o
+[392/512] Building CXX object tests/unit/agent/CMakeFiles/hcs_test_agent.dir/test_event_parser.cpp.o
+[393/512] Building CXX object tests/unit/api_schema/CMakeFiles/hcs_test_api_schema.dir/test_json_schema.cpp.o
+[394/512] Building CXX object tests/unit/api_chat_tools/CMakeFiles/hcs_test_api_chat_tools.dir/test_chat_tools.cpp.o
+[395/512] Building CXX object tests/unit/api_schema/CMakeFiles/hcs_test_api_schema.dir/test_json_guard_base64.cpp.o
+[396/512] Building CXX object tests/unit/api_vision/CMakeFiles/hcs_test_api_vision.dir/test_image_input.cpp.o
+[397/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_result.cpp.o
+[398/512] Building CXX object tests/unit/agent/CMakeFiles/hcs_test_agent.dir/test_session_manager.cpp.o
+[399/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_checked_math.cpp.o
+[400/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_lifecycle.cpp.o
+[401/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_memory_budget.cpp.o
+[402/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_path_guard.cpp.o
+[403/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_job_queue.cpp.o
+[404/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_model_registry.cpp.o
+[405/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_settings.cpp.o
+[406/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_engine_interface.cpp.o
+[407/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_logger.cpp.o
+[408/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_gguf_probe.cpp.o
+[409/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_state_dir.cpp.o
+[410/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_fs_util.cpp.o
+[411/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_diffusion_runtime.cpp.o
+[412/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_benchmark.cpp.o
+[413/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_image_profiles.cpp.o
+[414/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_job_queue_cancel_all.cpp.o
+[415/512] Building CXX object tests/unit/core/CMakeFiles/hcs_test_core.dir/test_safetensors_probe.cpp.o
+[416/512] Building CXX object tests/unit/gui/CMakeFiles/hcs_test_gui_assets.dir/test_gui_assets.cpp.o
+[417/512] Building CXX object tests/unit/hardware/CMakeFiles/hcs_test_hardware.dir/test_formatting.cpp.o
+[418/512] Building CXX object tests/unit/hardware/CMakeFiles/hcs_test_hardware.dir/test_memory_probe.cpp.o
+[419/512] Building CXX object tests/unit/hardware/CMakeFiles/hcs_test_hardware.dir/test_dynlib.cpp.o
+[420/512] Building CXX object tests/unit/hardware/CMakeFiles/hcs_test_hardware.dir/test_cpu_decode.cpp.o
+[421/512] Building CXX object tests/unit/kernels/CMakeFiles/hcs_test_kernels.dir/test_gemv_q8_0.cpp.o
+[422/512] Building CXX object tests/unit/kernels_oracle/CMakeFiles/hcs_test_kernels_oracle.dir/test_oracle.cpp.o
+[423/512] Building CXX object tests/unit/hardware/CMakeFiles/hcs_test_hardware.dir/test_doctor_live.cpp.o
+[424/512] Building CXX object tests/unit/merge/CMakeFiles/hcs_test_merge.dir/test_merge_math.cpp.o
+[425/512] Building CXX object tests/unit/lora/CMakeFiles/hcs_test_lora.dir/test_lora_library.cpp.o
+[426/512] Building CXX object tests/unit/planner/CMakeFiles/hcs_test_planner.dir/test_caps.cpp.o
+[427/512] Building CXX object tests/unit/merge/CMakeFiles/hcs_test_merge.dir/test_merge_files.cpp.o
+[428/512] Building CXX object tests/unit/planner/CMakeFiles/hcs_test_planner.dir/test_planner.cpp.o
+[429/512] Building CXX object tests/unit/scheduler/CMakeFiles/hcs_test_scheduler.dir/test_admission.cpp.o
+[430/512] Building CXX object tests/unit/planner/CMakeFiles/hcs_test_planner.dir/test_kernel_profile.cpp.o
+[431/512] Building CXX object tests/unit/scheduler/CMakeFiles/hcs_test_scheduler.dir/test_resource_probe.cpp.o
+[432/512] Building CXX object tests/unit/storage/CMakeFiles/hcs_test_storage.dir/test_sha256.cpp.o
+[433/512] Building CXX object tests/unit/storage/CMakeFiles/hcs_test_storage.dir/test_codec.cpp.o
+[434/512] Building CXX object tests/unit/storage/CMakeFiles/hcs_test_storage.dir/test_hcsmodel_parser.cpp.o
+[435/512] Building CXX object tests/unit/storage/CMakeFiles/hcs_test_storage.dir/test_gguf.cpp.o
+[436/512] Building CXX object tests/unit/storage/CMakeFiles/hcs_test_storage.dir/test_roundtrip.cpp.o
+[437/512] Building CXX object tests/unit/storage/CMakeFiles/hcs_test_storage.dir/test_stream.cpp.o
+[438/512] Building CXX object tests/unit/storage/CMakeFiles/hcs_test_storage.dir/test_source_faults.cpp.o
+[439/512] Building CXX object tests/unit/storage/CMakeFiles/hcs_test_storage.dir/test_vault_prefetch.cpp.o
+[440/512] Building CXX object tests/unit/storage/CMakeFiles/hcs_test_storage.dir/test_unplug.cpp.o
+[441/512] Building CXX object tests/unit/train/CMakeFiles/hcs_test_train.dir/test_eval_gate.cpp.o
+[442/512] Building CXX object tests/unit/train/CMakeFiles/hcs_test_train.dir/test_eval_report.cpp.o
+[443/512] Building CXX object tests/unit/train/CMakeFiles/hcs_test_train.dir/test_dataset_validator.cpp.o
+[444/512] Building CXX object tests/unit/train/CMakeFiles/hcs_test_train.dir/test_adapter_book.cpp.o
+[445/512] Building CXX object tests/unit/train/CMakeFiles/hcs_test_train.dir/test_pipeline.cpp.o
+[446/512] Building CXX object tests/unit/train/CMakeFiles/hcs_test_train.dir/test_chat_template.cpp.o
+[447/512] Building CXX object tests/unit/train/CMakeFiles/hcs_test_train.dir/test_dataset_prep.cpp.o
+[448/512] Building CXX object tests/unit/upscale/CMakeFiles/hcs_test_upscale.dir/test_upscale_pipeline.cpp.o
+[449/512] Building CXX object tests/unit/upscale/CMakeFiles/hcs_test_upscale.dir/test_ort_backend.cpp.o
+[450/512] Building CXX object tests/unit/train/CMakeFiles/hcs_test_train.dir/test_rsi_loop.cpp.o
+[451/512] Building CXX object tests/contract/api/CMakeFiles/hcs_test_api.dir/test_runtime_lifecycle.cpp.o
+[452/512] Building CXX object tests/contract/api/CMakeFiles/hcs_test_api.dir/test_http_benchmarks.cpp.o
+[453/512] Building CXX object tests/contract/api/CMakeFiles/hcs_test_api.dir/test_oom_injection.cpp.o
+[454/512] Building CXX object tests/contract/api/CMakeFiles/hcs_test_api.dir/test_http_handler.cpp.o
+[455/512] Building CXX object tests/contract/api/CMakeFiles/hcs_test_api.dir/test_vault_load.cpp.o
+[456/512] Building CXX object tests/contract/api_chat_tools/CMakeFiles/hcs_test_api_chat_tools_contract.dir/test_chat_tools_contract.cpp.o
+[457/512] Building CXX object tests/contract/api_http/CMakeFiles/hcs_test_api_http.dir/test_http_socket.cpp.o
+[458/512] Building CXX object tests/contract/api_http/CMakeFiles/hcs_test_api_http.dir/test_http_transport_negative.cpp.o
+[459/512] Building CXX object tests/contract/api_http/CMakeFiles/hcs_test_api_http.dir/test_http_shutdown.cpp.o
+[460/512] Building CXX object tests/contract/api_image/CMakeFiles/hcs_test_api_image.dir/test_image_routes.cpp.o
+[461/512] Building CXX object tests/contract/api_image/CMakeFiles/hcs_test_api_image_lora_upscale.dir/test_image_lora_upscale.cpp.o
+[462/512] Building CXX object tests/contract/api_vision/CMakeFiles/hcs_test_api_vision_contract.dir/test_vision_contract.cpp.o
+[463/512] Building CXX object tests/contract/cli/CMakeFiles/hcs_test_cli.dir/test_cli.cpp.o
+[464/512] Building CXX object tests/contract/cli/CMakeFiles/hcs_test_cli.dir/test_cli_cache.cpp.o
+[465/512] Building CXX object tests/contract/api_overload/CMakeFiles/hcs_test_api_overload.dir/test_api_overload.cpp.o
+[466/512] Building CXX object tests/contract/cli/CMakeFiles/hcs_test_cli.dir/test_cli_remote.cpp.o
+[467/512] Building CXX object tests/contract/cli/CMakeFiles/hcs_test_cli.dir/test_cli_upscale.cpp.o
+[468/512] Building CXX object tests/contract/cli/CMakeFiles/hcs_test_cli.dir/test_cli_merge.cpp.o
+[469/512] Building CXX object tests/parser-fuzz/storage/CMakeFiles/hcs_test_storage_mutation_fuzz.dir/test_mutation_fuzz.cpp.o
+[470/512] Building CXX object tests/integration/diffusion_engine/CMakeFiles/hcs_test_diffusion_engine.dir/test_diffusion_engine.cpp.o
+[471/512] Building CXX object tests/contract/mcp_image/CMakeFiles/hcs_test_mcp_image.dir/test_mcp_image.cpp.o
+[472/512] Building CXX object tests/contract/mcp/CMakeFiles/hcs_test_mcp.dir/test_mcp.cpp.o
+[473/512] Building CXX object tests/integration/llama_engine/CMakeFiles/hcs_test_llama_engine.dir/test_llama_engine.cpp.o
+[474/512] Building CXX object tests/integration/llama_vision/CMakeFiles/hcs_test_llama_vision.dir/test_llama_vision.cpp.o
+[475/512] Linking CXX static library lib/libgmock_main.a
+[476/512] Linking CXX executable bin/hcs_storage_bench
+[477/512] Linking CXX executable bin/HCSInfer
+[478/512] Building CXX object tests/integration/storage/CMakeFiles/hcs_test_storage_real_model.dir/test_real_gguf.cpp.o
+[479/512] Linking CXX executable bin/hcs_test_agent
+[480/512] Linking CXX executable bin/hcs_test_api_chat_tools
+[481/512] Linking CXX executable bin/hcs_test_api_schema
+[482/512] Linking CXX executable bin/hcs_test_api_vision
+[483/512] Linking CXX executable bin/hcs_test_core
+[484/512] Linking CXX executable bin/hcs_test_gui_assets
+[485/512] Linking CXX executable bin/hcs_test_hardware
+[486/512] Linking CXX executable bin/hcs_test_kernels
+[487/512] Linking CXX executable bin/hcs_test_kernels_oracle
+[488/512] Linking CXX executable bin/hcs_test_lora
+[489/512] Linking CXX executable bin/hcs_test_planner
+[490/512] Linking CXX executable bin/hcs_test_merge
+[491/512] Linking CXX executable bin/hcs_test_storage
+[492/512] Linking CXX executable bin/hcs_test_scheduler
+[493/512] Linking CXX executable bin/hcs_test_train
+[494/512] Linking CXX executable bin/hcs_test_upscale
+[495/512] Linking CXX executable bin/hcs_test_api_chat_tools_contract
+[496/512] Linking CXX executable bin/hcs_test_api
+[497/512] Linking CXX executable bin/hcs_test_api_image
+[498/512] Linking CXX executable bin/hcs_test_api_image_lora_upscale
+[499/512] Linking CXX executable bin/hcs_test_api_overload
+[500/512] Linking CXX executable bin/hcs_test_api_http
+[501/512] Linking CXX executable bin/hcs_test_api_vision_contract
+[502/512] Linking CXX executable bin/hcs_test_mcp
+[503/512] Linking CXX executable bin/hcs_test_mcp_image
+[504/512] Linking CXX executable bin/hcs_test_storage_mutation_fuzz
+[505/512] Linking CXX executable bin/hcs_test_cli
+[506/512] Linking CXX executable bin/hcs_test_llama_engine
+[507/512] Linking CXX executable bin/hcs_test_llama_vision
+[508/512] Linking CXX executable bin/hcs_test_diffusion_engine
+[509/512] Linking CXX executable bin/hcs_test_storage_real_model
+[510/512] Building CXX object tests/integration/shutdown_real/CMakeFiles/hcs_test_shutdown_real.dir/test_shutdown_real.cpp.o
+[511/512] Linking CXX executable bin/hcs_test_shutdown_real
+CLANG_BUILD_EXIT=0

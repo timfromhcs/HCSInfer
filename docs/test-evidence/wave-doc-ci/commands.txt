@@ -1,0 +1,23 @@
+# Working directory: /workspace/app (branch kilo/hybrid-panda-hp6)
+# Date: 2026-11-29 (UTC). All commands run in the cloud container, no Windows toolchain and no models.
+
+node --version                                  # v24.22.1
+npm --version                                    # 11.19.1
+cd web && npm test                               # 46 tests, 46 pass, 0 fail, 517 ms
+cd /workspace/app
+PYTHONPATH=python/src python3 -m pytest -q python/tests/test_client_unit.py python/tests/test_wheel_tags_and_exe.py
+                                                 # 5 passed, 1 skipped (skip needs a real EXE)
+python3 tools/check_links.py                     # RED: 1 broken link -> fixed -> GREEN: 124 files, 120 links, 0 broken
+/tmp/kilo2/actionlint -color=false .github/workflows/*.yml   # actionlint 1.7.12, 0 findings (before and after the edit)
+bash -n scripts/verify-posix.sh                  # syntax OK
+python3 -m compileall -q python/src tools        # OK
+python3 -m mypy --config-file python/pyproject.toml python/src python/tests
+                                                 # Success: no issues found in 9 source files
+cd web && npm run build                          # web/dist ready: 12 files, 86744 bytes
+cd web && node tests/e2e/boot.mjs --evidence /workspace/app/artifacts/local-linux/web-boot
+                                                 # PASS: 14/14 (real Chromium, no WebGPU adapter)
+cd /workspace/app
+for f in scripts/*.sh; do bash -n "$f"; done    # OK
+find . (excluding build/external/.git) -name '*.json' -exec jq empty {} \;
+                                                 # 3 historical evidence JSON files are not parseable; documented in
+                                                 # docs/test-evidence/README.md, files left unchanged as historical records

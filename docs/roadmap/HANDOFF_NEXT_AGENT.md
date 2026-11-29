@@ -46,6 +46,12 @@ kein Fake-PASS aus einem Mock, `BLOCKED`/`NOT RUN` bleiben sichtbar.**
   Submodule-Pin + `external/dependency-lock.json` + `THIRD_PARTY_NOTICES.md` aktualisieren, frisch konfigurieren,
   CPU+Vulkan-Build, volles CTest mit echten Modellen, B0/B1 gegen die alte Baseline vergleichen. Danach OSV-Gate erneut
   laufen lassen und das `osv-allowlist.json` entsprechend bereinigen. **Kein Pin-Bump ohne Build/Tests.**
+- **Recherche 2026-11-29 (nur lesend, kein Pin-Bump):** GitHub-API `GET /repos/ggml-org/llama.cpp/commits/b12556`
+  liefert den Fix-Commit `50518b64c6f2` (`model : hrm : do not compute slot count as uint32_t (#32601)`,
+  2026-11-19). Der aktuelle Pin `d3c3e242c16b…` liegt davor; die Advisory API bestätigt `high` für `b11003` vor
+  `b12556`. Ein Bump wurde **nicht** vorgenommen: er verlangt eine eigene Kompatibilitätsänderung mit Windows-,
+  Vulkan- und Realmodell-Verifikation, die in diesem Container nicht möglich ist. Die model-free Linux-Baseline für
+  einen späteren Vergleich steht in `docs/test-evidence/local-linux-rc2/` (998/998 CTest).
 - **Akzeptanz:** OSV-Gate 0 ungelöste High/Critical-Findings; CTest grün; Evidence unter `final-v110/security-pin/`.
 - **Alternative:** explizite Owner-Entscheidung zum Waiver — dann im Release-Notes als bewusst akzeptiertes Risiko
   dokumentieren, nie stillschweigend.

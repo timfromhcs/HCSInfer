@@ -1,0 +1,24 @@
+# Working directory: /workspace/app, branch kilo/hybrid-panda-hp6
+# Dates: 2026-11-29 UTC. Debian 13 cloud container, 2 CPUs, GCC 14.2.0.
+
+git submodule update --init --recursive          # all pinned commits checked out (see SUMMARY.md)
+cmake --preset linux-gcc-release                 # artifacts/local-linux/configure.txt, exit 0
+cmake --build --preset linux-gcc-release --parallel 4
+                                                 # artifacts/local-linux/build.txt: 512/512, BUILD_EXIT=0
+./build/linux-gcc-release/bin/HCSInfer --version # HCSInfer 1.1.0-rc.2
+./build/linux-gcc-release/bin/HCSInfer doctor --json > docs/test-evidence/local-linux-rc2/doctor.json
+                                                 # exit 0, jq empty: valid JSON
+ctest --preset linux-gcc-release --output-on-failure
+                                                 # artifacts/local-linux/ctest-portable.txt:
+                                                 # 100% tests passed, 0 failed out of 998, 11 skipped, 64.14 s
+npm --prefix web test                            # 46/46 pass
+cd web && node tests/e2e/boot.mjs --evidence /workspace/app/artifacts/local-linux/web-boot
+                                                 # 14/14 PASS with real Chromium; WebGPU inference NOT RUN
+python3 tools/check_links.py                     # 125 markdown files, 0 broken
+/tmp/kilo2/actionlint -color=false .github/workflows/*.yml   # 0 findings
+cmake --preset linux-clang-release && cmake --build --preset linux-clang-release --parallel 3
+                                                 # clang 19: 512/512, BUILD_EXIT=0
+ctest --preset linux-clang-release --output-on-failure
+                                                 # 100% tests passed, 0 failed out of 998
+scripts/verify-posix.sh                           # all six steps PASS (verify-posix-status.txt)
+

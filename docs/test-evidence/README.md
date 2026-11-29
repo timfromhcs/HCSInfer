@@ -40,6 +40,19 @@ next to it.
 | `W4-static-exe/` | static-CRT `/MT` + `GGML_OPENMP=OFF` single-EXE experiment: build, 783/783 tests, `dumpbin` (system DLLs only), real llama/SD1.5 runs; clean-machine test NOT RUN |
 | `vulkan-kernels/` | M8 Q8_0 GEMV: SPIR-V validation, `kernel-cpu`/`kernel-vulkan` correctness (4/4 on the real 680M), isolated CPU-vs-Vulkan benchmark (feature-flagged, not default-enabled) |
 
+## JSON artifact integrity caveat
+
+A repository-wide `jq empty` check (2026-11-29) found three `*.json` evidence files that are **not valid JSON** and must
+not be consumed by a parser as machine-readable results:
+
+* `final-s0/doctor-smoke.json` - truncated after the first few lines (a preview, not a full `doctor --json` result).
+* `final-s1/tune-quick.json` - a valid JSON object followed by a shell line `TUNE_EXIT=0`; the numbers in the object are
+  usable, the file as a whole is a combined stdout/log capture.
+* `final-v110/w1-posix/serve-runtime.json` - truncated inside a JSON string (a `head -c` preview of the runtime reply).
+
+The files are kept unchanged as historical records. A gate that needs JSON must use a fresh capture; do not "fix" an
+old artifact by editing evidence to make a check pass.
+
 ## Redaction policy
 
 These files are published with the repository, so:

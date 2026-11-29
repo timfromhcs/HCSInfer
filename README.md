@@ -5,7 +5,7 @@
 **One local app for chat, image understanding and image generation. No cloud account, no hosted inference, no content telemetry.**
 
 [![CI: hosted gate green on 344123c](https://img.shields.io/badge/CI-hosted%20green%20(344123c)-brightgreen)](https://github.com/timfromhcs/HCSInfer/actions/workflows/pr.yml)
-![Source version](https://img.shields.io/badge/source-1.1.0--rc.2-orange)
+![Source version](https://img.shields.io/badge/version-1.1.0--rc.2-orange)
 ![Published binaries](https://img.shields.io/badge/binaries-1.1.0--rc.1-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -21,7 +21,9 @@ as two static EXEs (CPU-only, plus a Vulkan build that loads the system `vulkan-
 ZIP; Linux/macOS CPU builds and wheels are produced by the release pipeline.
 
 > **Status: 1.1.0-rc.2 source, release candidate — not a stable release.** The source tree has been bumped to rc.2 after
-> integrating the CI/platform wave; **no rc.2 binaries have been built yet**. All PASS results quoted below were measured
+> integrating the CI/platform wave; **no rc.2 release binaries have been produced**. A native Linux CPU rc.2 binary was
+> built from this source in a Debian container for model-free verification only — it is not a release asset. All Windows,
+> Vulkan and real-model PASS results quoted below were measured
 > on **1.1.0-rc.1** binaries or earlier commits of the verified line, on one machine (Ryzen 7 7735HS, Radeon 680M,
 > Windows 11). A stable `v1.1.0` tag is blocked by a high-severity vulnerability in the pinned llama.cpp revision
 > ([CVE-2026-133710](https://github.com/advisories/GHSA-92hv-w2fh-9w89)) and by the owner-gated items in
@@ -37,6 +39,7 @@ ZIP; Linux/macOS CPU builds and wheels are produced by the release pipeline.
 
 ## Install
 
+The earlier `v1.0.0-rc.1` tag remains in Git history; the current published tag is `v1.1.0-rc.1`.
 The tag `v1.1.0-rc.1` is pushed and its hosted `release` workflow produced a **draft** pre-release (not public, no PyPI
 upload), with 8 verified assets. The files below are the **rc.1** artifacts; their SHA-256 hashes are in
 `SHA256SUMS.txt` in the draft. The rc.2 source needs a fresh Windows build before new assets can exist — see
@@ -276,7 +279,12 @@ git clone --recurse-submodules https://github.com/timfromhcs/HCSInfer.git ; cd H
 python tools\check_links.py                                           # documentation link check
 ```
 
-On Linux: `cmake --preset linux-gcc-release && cmake --build --preset linux-gcc-release` (see [`docs/build.md`](docs/build.md)).
+On Linux: `cmake --preset linux-gcc-release && cmake --build --preset linux-gcc-release`, or one reproducible loop with
+`scripts/verify-posix.sh` (configure, build, portable CTest, web tests and, if Chromium is installed, the headless boot
+check; see [`docs/build.md`](docs/build.md)). The rc.2 source was built this way on native Debian 13 with GCC 14.2.0:
+`HCSInfer --version` prints `HCSInfer 1.1.0-rc.2` and `doctor --json` returns valid JSON
+([`docs/test-evidence/local-linux-rc2/`](docs/test-evidence/local-linux-rc2/SUMMARY.md)). This proves the CPU source
+build, not Windows, Vulkan, real-model inference or release packaging.
 Tests needing real models skip (and report NOT RUN) unless `HCS_TEST_GGUF`, `HCS_TEST_VLM` + `HCS_TEST_MMPROJ` or
 `HCS_TEST_DIFFUSION_MODEL` point at one. `HF_TOKEN` is only ever used as an environment variable name; it is never
 logged or committed.

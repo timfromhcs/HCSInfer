@@ -1,6 +1,8 @@
 # Install HCSInfer
 
-HCSInfer 1.1.0-rc.2 is the current source version; it is a release candidate, not a stable release. The binaries published so far are still **1.1.0-rc.1** and were verified end to end on one machine (Ryzen 7 7735HS, Radeon 680M, Windows 11). Rebuild on Windows is required before rc.2 assets exist (see `docs/release-notes-1.1.0-rc.2.md`).
+HCSInfer 1.1.0-rc.2 is the current source version; it is a release candidate, not a stable release. The binaries published so far are still **1.1.0-rc.1** and were verified end to end on one machine (Ryzen 7 7735HS, Radeon 680M, Windows 11). Rebuild on Windows is required before rc.2 release assets exist (see `docs/release-notes-1.1.0-rc.2.md`). A native Linux
+CPU binary was built from rc.2 source for model-free verification only
+([`docs/test-evidence/local-linux-rc2/`](test-evidence/local-linux-rc2/SUMMARY.md)); it is not published.
 Nothing here is published yet: the files below are produced locally by `scripts/release-local.ps1` or by the draft
 release workflow (`.github/workflows/release.yml`). Models are not included; bring your own GGUF files and respect their
 licences. Details of every artefact: [packaging.md](packaging.md).

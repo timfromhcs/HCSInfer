@@ -28,6 +28,12 @@ cmake --build --preset linux-gcc-release -j4
 ctest --preset linux-gcc-release            # runs the portable labels: unit|contract|parser|kernel-cpu
 ```
 
+`scripts/verify-posix.sh` runs that same model-free loop (configure, build, portable CTest, `web/npm test`, plus the
+headless web boot check when Chromium/Chrome is installed) with strict error handling and writes each full log plus
+`environment.txt`/`status.txt` under `artifacts/verify-posix/` (ignored by Git). Override with `PRESET=`, `JOBS=` and
+`EVIDENCE=`. It proves only the portable labels and the browser shell; real-model, Vulkan-device, Radeon and WebGPU
+gates stay **NOT RUN** and need the manual runs described in `AGENTS.md` 16 and 26.7.
+
 * The presets set `GGML_NATIVE=OFF` and `GGML_OPENMP=OFF` so the binary never depends on the build machine's CPU
   or on libgomp. On x86 Linux the ggml CPU kernels are built for the x86-64-v3 baseline (AVX2, FMA, F16C, BMI2); a
   CPU without AVX2 is not supported by these presets. The executable links libstdc++/libgcc statically; glibc

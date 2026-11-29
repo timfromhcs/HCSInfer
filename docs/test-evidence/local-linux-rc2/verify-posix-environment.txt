@@ -1,0 +1,8 @@
+timestamp_utc=2026-11-29T18:56:57Z
+commit=7f1c3a3f52099f1dc4e2dd77221dd2e6824f1897
+preset=linux-gcc-release
+jobs=4
+cmake=cmake version 3.31.6
+cxx=c++ (Debian 14.2.0-19) 14.2.0
+node=v24.22.1
+npm=11.19.1

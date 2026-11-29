@@ -1,0 +1,9 @@
+timestamp_utc=2026-11-29T18:29:34Z
+commit=1f743011b7f58c7989bcf3e138cfbfc5f3a32232
+cmake=cmake version 3.31.6
+gcc=gcc (Debian 14.2.0-19) 14.2.0
+os=Debian GNU/Linux 13 (trixie)
+kernel=6.18.64-cloudflare-microvm-2026.11.44
+node=v24.22.1
+npm=11.19.1
+python=Python 3.13.5

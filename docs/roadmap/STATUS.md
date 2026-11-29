@@ -1,7 +1,29 @@
 # HCSInfer status
 
-Last updated: 2026-11-29 (integration of the verified CI/platform line, rc.2 source bump). Statuses: PASS / FAIL / BLOCKED / NOT RUN. Nothing below is claimed without an evidence file or an
+Last updated: 2026-11-29 (S7 native Linux rc.2 verification added). Statuses: PASS / FAIL / BLOCKED / NOT RUN. Nothing below is claimed without an evidence file or an
 inspected source file; items with no evidence are NOT RUN or BLOCKED.
+
+## S7 (2026-11-29): native Linux rc.2 build, model-free tests, docs/CI integrity
+
+Session branch `kilo/hybrid-panda-hp6`, commit `1f74301` pushed to `origin`. Evidence:
+`docs/test-evidence/local-linux-rc2/` and `docs/test-evidence/wave-doc-ci/`. This is a cloud container (Debian 13,
+GCC 14.2.0, CMake 3.31.6, 2 CPUs), **not** the owner's Windows/Radeon machine and not a release build.
+
+| Gate | Status | Evidence / reason |
+|---|---|---|
+| Pinned submodules checked out | PASS | llama.cpp `d3c3e242`, stable-diffusion.cpp `532d2c15`, prime-agent `8980e66f2f07`; sd.cpp ggml `eeda9ec48` |
+| Configure + build `linux-gcc-release` | PASS | `artifacts/local-linux/configure.txt`, `build.txt`: 512/512 steps, exit 0, no errors/warnings |
+| rc.2 binary identity | PASS | `HCSInfer --version` = `HCSInfer 1.1.0-rc.2`; `doctor --json` valid JSON (`local-linux-rc2/doctor.json`) |
+| Portable CTest (`unit|contract|parser|kernel-cpu`) | PASS | `ctest-portable.txt`: 998/998, 0 failed, 11 skips = NOT RUN (GPU heap, ORT real runtime/model, Windows-only socket audits), 64.14 s |
+| Full CTest (all labels) | PASS (red -> green) | `local-linux-rc2/ctest-full-RED.txt`: 1/1051 failed (Windows-only absolute-path test fixture on POSIX); fixed in test data, no assertion weakened; `ctest-full-GREEN.txt`: **1051/1051, 0 failed**, 49 skips = NOT RUN; root cause in `local-linux-rc2/full-ctest-fix.md` |
+| Clang 19 second compiler | PASS | `local-linux-rc2/{configure-clang,build-clang,ctest-clang-portable}.txt`: 512/512 build steps, portable CTest 998/998; 0 warnings in HCS `src/`/`tests/` (20 upstream warnings only) |
+| `scripts/verify-posix.sh` end-to-end | PASS | `local-linux-rc2/verify-posix-status.txt`: configure/build/CTest/web unit/headless boot all PASS |
+| Web unit tests / headless boot / dist | PASS | 46/46; 14/14 with real Chromium; `npm run build` 12 files; WebGPU inference NOT RUN |
+| Python unit tests / mypy --strict | PASS | 5 passed, 1 skipped (needs a real EXE); 0 type issues in 9 files |
+| Docs link check / actionlint / shell + Python syntax | PASS (red -> green) | one broken evidence link fixed; 127 markdown files, 0 broken links; actionlint 1.7.12, 0 findings |
+| JSON artifact audit | PARTIAL (documented) | three historical evidence `*.json` files are truncated/concatenated; listed in `docs/test-evidence/README.md`, left unchanged |
+| Hosted `pr-quick-gate` on `main` `f6216fe` | **FAIL -> fixed locally (hosted re-run pending)** | run `46292706225`: 3 Windows build+ctest jobs failed only on `version_bump_script` (README badge spelling `source-` instead of `version-`, missing historic `v1.0.0-rc.1` mention). Exact PowerShell test reproduced red locally, README fixed, same test green 18/18; evidence `docs/test-evidence/ci-red-version-bump/`. Not claimed green until the hosted gate re-runs. |
+| rc.2 Windows/Vulkan binaries, real models, Radeon, packaging, publish | NOT RUN / BLOCKED | no MSVC, GPU, model files or owner approval in this container; stable `v1.1.0` still blocked by CVE-2026-133710 |
 
 ## S6 (2026-11-29): integrate all branch work, honest release state, handoff
 

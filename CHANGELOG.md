@@ -1,12 +1,23 @@
 # Changelog
 
 Derived from `git log`. The current in-tree version is `1.1.0-rc.2` (CMake `project(VERSION 1.1.0)` plus
-`HCS_VERSION_SUFFIX "-rc.2"`; the wheel spells it `1.1.0rc2`, npm `1.1.0-rc.2`). The rc.2 source has **not** been built
-into binaries; the pushed tag and GitHub draft release are `1.1.0-rc.1`. Entries describe what the commits changed;
+`HCS_VERSION_SUFFIX "-rc.2"`; the wheel spells it `1.1.0rc2`, npm `1.1.0-rc.2`). No rc.2 **release** binaries exist;
+a Linux CPU binary was built from rc.2 source for model-free verification in a Debian container. The pushed tag and
+GitHub draft release are `1.1.0-rc.1`. Entries describe what the commits changed;
 PASS/NOT RUN state of each feature is in `docs/roadmap/STATUS.md`.
 
-## 1.1.0-rc.2 (source version, 2026-11-29; no binaries built)
+## 1.1.0-rc.2 (source version, 2026-11-29; Linux CPU verification binary only, no release assets)
 
+- Fixed the hosted `pr-quick-gate` red on `main` `f6216fe`: three Windows build+ctest jobs failed only on
+  `version_bump_script` because the rewritten README used a `source-` shields.io badge and no longer mentioned the
+  historic `v1.0.0-rc.1` tag. The exact PowerShell test was reproduced red, the README was corrected and the test is
+  green again locally (18/18). Hosted re-run still pending; evidence: `docs/test-evidence/ci-red-version-bump/`.
+- Native Linux verification: GCC 14 and Clang 19 build the rc.2 source (512/512 steps each), the CLI prints
+  `1.1.0-rc.2`, `doctor --json` is valid JSON, portable CTest is 998/998 on both compilers and the full suite is
+  1051/1051 after a root-cause fix to a Windows-only test fixture. Added the reproducible `scripts/verify-posix.sh`
+  loop (configure/build/CTest/web unit/headless boot), a CI documentation-link gate, and one broken-link fix.
+  Evidence: `docs/test-evidence/local-linux-rc2/` and `docs/test-evidence/wave-doc-ci/`. No Windows, Vulkan,
+  real-model or release-package gate is claimed by this work.
 - Integrated the verified `ci/release-dryrun` line into the main line by fast-forward: 33 commits, 194 files, including
   the POSIX/CPU port, multi-platform release pipeline and wheels, Linux CI, and the wave-2 agent merges with their
   salvage. Hosted `pr-quick-gate` (run `46060955656`) and `release` (run `46060955267`) are green on the integrated head
