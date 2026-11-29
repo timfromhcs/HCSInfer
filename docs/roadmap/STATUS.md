@@ -22,6 +22,7 @@ GCC 14.2.0, CMake 3.31.6, 2 CPUs), **not** the owner's Windows/Radeon machine an
 | Python unit tests / mypy --strict | PASS | 5 passed, 1 skipped (needs a real EXE); 0 type issues in 9 files |
 | Docs link check / actionlint / shell + Python syntax | PASS (red -> green) | one broken evidence link fixed; 127 markdown files, 0 broken links; actionlint 1.7.12, 0 findings |
 | JSON artifact audit | PARTIAL (documented) | three historical evidence `*.json` files are truncated/concatenated; listed in `docs/test-evidence/README.md`, left unchanged |
+| Hosted `pr-quick-gate` on `main` `f6216fe` | **FAIL -> fixed locally (hosted re-run pending)** | run `46292706225`: 3 Windows build+ctest jobs failed only on `version_bump_script` (README badge spelling `source-` instead of `version-`, missing historic `v1.0.0-rc.1` mention). Exact PowerShell test reproduced red locally, README fixed, same test green 18/18; evidence `docs/test-evidence/ci-red-version-bump/`. Not claimed green until the hosted gate re-runs. |
 | rc.2 Windows/Vulkan binaries, real models, Radeon, packaging, publish | NOT RUN / BLOCKED | no MSVC, GPU, model files or owner approval in this container; stable `v1.1.0` still blocked by CVE-2026-133710 |
 
 ## S6 (2026-11-29): integrate all branch work, honest release state, handoff

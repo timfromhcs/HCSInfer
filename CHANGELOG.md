@@ -8,6 +8,10 @@ PASS/NOT RUN state of each feature is in `docs/roadmap/STATUS.md`.
 
 ## 1.1.0-rc.2 (source version, 2026-11-29; Linux CPU verification binary only, no release assets)
 
+- Fixed the hosted `pr-quick-gate` red on `main` `f6216fe`: three Windows build+ctest jobs failed only on
+  `version_bump_script` because the rewritten README used a `source-` shields.io badge and no longer mentioned the
+  historic `v1.0.0-rc.1` tag. The exact PowerShell test was reproduced red, the README was corrected and the test is
+  green again locally (18/18). Hosted re-run still pending; evidence: `docs/test-evidence/ci-red-version-bump/`.
 - Native Linux verification: GCC 14 and Clang 19 build the rc.2 source (512/512 steps each), the CLI prints
   `1.1.0-rc.2`, `doctor --json` is valid JSON, portable CTest is 998/998 on both compilers and the full suite is
   1051/1051 after a root-cause fix to a Windows-only test fixture. Added the reproducible `scripts/verify-posix.sh`

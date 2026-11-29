@@ -5,7 +5,7 @@
 **One local app for chat, image understanding and image generation. No cloud account, no hosted inference, no content telemetry.**
 
 [![CI: hosted gate green on 344123c](https://img.shields.io/badge/CI-hosted%20green%20(344123c)-brightgreen)](https://github.com/timfromhcs/HCSInfer/actions/workflows/pr.yml)
-![Source version](https://img.shields.io/badge/source-1.1.0--rc.2-orange)
+![Source version](https://img.shields.io/badge/version-1.1.0--rc.2-orange)
 ![Published binaries](https://img.shields.io/badge/binaries-1.1.0--rc.1-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -39,6 +39,7 @@ ZIP; Linux/macOS CPU builds and wheels are produced by the release pipeline.
 
 ## Install
 
+The earlier `v1.0.0-rc.1` tag remains in Git history; the current published tag is `v1.1.0-rc.1`.
 The tag `v1.1.0-rc.1` is pushed and its hosted `release` workflow produced a **draft** pre-release (not public, no PyPI
 upload), with 8 verified assets. The files below are the **rc.1** artifacts; their SHA-256 hashes are in
 `SHA256SUMS.txt` in the draft. The rc.2 source needs a fresh Windows build before new assets can exist — see
