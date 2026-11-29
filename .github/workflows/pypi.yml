@@ -37,7 +37,7 @@ jobs:
           echo '::error::workflow_dispatch needs wheels-run-id (a wheels.yml run)'; exit 1
       - name: Download distributions from a wheels.yml run
         if: github.event_name == 'workflow_dispatch' && inputs.wheels-run-id != ''
-        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           pattern: "{wheel-*,sdist}"
           path: dist
@@ -55,7 +55,7 @@ jobs:
           mkdir dist
           # fails closed when the release carries no wheels/sdist
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dist --pattern '*.whl' --pattern '*.tar.gz'
-      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
       - name: Verify distributions
@@ -67,7 +67,7 @@ jobs:
           python -m pip install --upgrade twine
           python -m twine check --strict dist/*
           echo "count=$(find dist -maxdepth 1 -type f | wc -l)" >> "$GITHUB_OUTPUT"
-      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6.0.0
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: dist-to-publish
           path: dist/*
@@ -85,7 +85,7 @@ jobs:
       id-token: write # Trusted Publishing (OIDC) and attestations; no long-lived secret
       contents: read
     steps:
-      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: dist-to-publish
           path: dist
