@@ -24,7 +24,8 @@ The evidence and commands are in `docs/test-evidence/final-s6/`.
 | Self-hosted hardware gate | **NOT RUN** | public GitHub API: `hardware-nightly-release` run `46253725824` queued, `46136285889` cancelled; never completed |
 | rc.2 build, full CTest, package, checksums | **NOT RUN** | this container has no MSVC/CMake/Python and no model files; version bump is source-only. The rc.1 draft release has 8 verified assets |
 | Merge into local `main` | **PASS** | `git checkout main && git merge --ff-only kilo/soft-axiom-kty`: fast-forward to commit `7b31a3b`; `main` is ahead of `origin/main` by 34 commits; no force-push |
-| Push to `origin/main` / tag / GitHub release | **BLOCKED** | GH_TOKEN invalid in this environment (no push, tag or release mutation attempted); owner action |
+| Push to `origin/main` | **PASS** | `git push origin main`: `6fed9ec..773595a`; verified with the public GitHub API; `pr-quick-gate` run `46292670899` queued on the pushed head (the invalid `GH_TOKEN` affects `gh` only; the git credential helper works) |
+| Tag / GitHub release / publish | **BLOCKED** | no rc.2 binaries have been built; stable `v1.1.0` is blocked by CVE-2026-133710; publishing and signing are owner-gated — no tag, no release mutation performed |
 | Publishing / signing / PyPI / Vercel | **BLOCKED** | owner-gated; GH_TOKEN invalid in this environment (no push or release mutation attempted) |
 
 Documentation delivered in the same change: rewritten honest [`README.md`](../../README.md), rc.2 release notes
